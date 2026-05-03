@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini AI - Log in</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Phishing Awareness Banner -->
+    <div class="warning-banner" id="warningBanner">
+        <div class="warning-content">
+            <i class="fas fa-exclamation-triangle"></i>
+            <span>Halaman ini adalah simulasi edukasi keamanan cyber. Perhatikan URL sebelum memasukkan data sensitif.</span>
+        </div>
+    </div>
+
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="login-container">
+        <div class="glass-card">
+            <!-- Left Side: Login Form -->
+            <div class="login-section">
+                <div class="login-header">
+                    <h1>Log in</h1>
+                </div>
+                
+                <form class="login-form" onsubmit="event.preventDefault();">
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Enter your password" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">Log in</button>
+                    
+                    <div class="divider">
+                        <span>or</span>
+                    </div>
+                    
+                    <button type="button" class="btn-google">
+                        <img src="https://www.gstatic.com/images/branding/product/1x/gsa_512dp.png" alt="Google">
+                        Continue with Google
+                    </button>
+                    
+                    <div class="form-footer">
+                        <p>Forgot your password? <a href="#">Rest password</a></p>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Right Side: Info Section -->
+            <div class="info-section">
+                <div class="promo-box">
+                    <h2>Turn your ideas into Reality</h2>
+                </div>
+                
+                <div class="promo-content">
+                    <p class="subtitle">We are</p>
+                    <h3>Invite only right now.</h3>
+                    <p class="description">10 Million+ people have joined our network. We invite you to join the tribe.</p>
+                    
+                    <div class="dot-indicator">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <span>Invite your friends</span>
+                    <div class="icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Simple interactive elements
+        document.querySelectorAll('.input-group input').forEach(input => {
+            input.addEventListener('focus', () => {
+                input.parentElement.classList.add('focused');
+            });
+            input.addEventListener('blur', () => {
+                input.parentElement.classList.remove('focused');
+            });
+        });
+    </script>
+</body>
+</html>
